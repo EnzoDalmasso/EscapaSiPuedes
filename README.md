@@ -1,5 +1,26 @@
 # Escapa Si Puedes
 
+**English** · [Español](#español)
+
+## English
+
+Third-person game made with Blueprints as the final project for an Unreal course (January to April 2025). It was built in Unreal Engine 5.3 and later moved to 5.8. You start locked in a cell and have to escape without being caught by the guards.
+
+Before opening the editor, the whole map was sketched by hand with every guard, key and switch. The full design document is in `Final_GDD.docx`.
+
+**Main features**
+- Guard AI with an AI Controller, AI Perception (sight and damage) and a Behavior Tree with its Blackboard.
+- Escape route with a hidden lockpick, keys dropped by a guard and switches that open doors.
+- Controls: WASD to move, mouse for camera, Space to jump, E to interact.
+
+**Tech stack:** Unreal Engine 5.8 (originally 5.3), Blueprints.
+
+> The complete documentation (setup, architecture and details) is in Spanish below.
+
+---
+
+## Español
+
 Juego en tercera persona hecho con Blueprints como trabajo final de la materia de Unreal (enero a abril de 2025). Lo desarrollé en Unreal Engine 5.3 y después lo pasé a 5.8. Arrancás encerrado en una celda y tenés que salir de la cárcel sin que te agarren los policías que patrullan las torres y los pasillos.
 
 Antes de tocar el editor dibujé el mapa entero en un croquis, con dónde va cada guardia, cada llave y cada interruptor:
